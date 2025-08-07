@@ -10,6 +10,8 @@ import Language from "./assets/Language.png";
 import Blockchain from "./assets/blockchain.png";
 import Global from "./assets/Global.png";
 import pic from "./assets/pic.png"
+import { LogoBox } from "./LogoBox";
+import { CoreOfferings } from "./Co-Offerings/CoreOfferings";
 
  
 export default function Home() {
@@ -69,16 +71,18 @@ export default function Home() {
       </div>
 
       {/* Icons */}
-      <div className=" flex  w-[90%] mx-auto">
+      {/* <div className=" flex  w-[90%] mx-auto">
         <img className=" w-[180px] " src={image3.src} />
         <img src={image3.src} />
         <img src={image3.src} />
         <img src={image3.src} />
         <img src={image3.src} />
         <img src={image3.src} />
-      </div>
+      </div> */}
+         <LogoBox />
 
       {/* Our Core Offering */}
+      <CoreOfferings />
       <section className="w-10/11 mx-auto grid lg:grid-cols-2 sm:grid-cols-1 gap-4 mt-[30px] p-8">
         {/* left div */}
         <div className="flex flex-wrap gap-[30px]  w-[90%]">

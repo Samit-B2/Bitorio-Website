@@ -9,7 +9,15 @@ module.exports = {
     "./src/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        sans: ['"DM Sans"', 'sans-serif'], // override default
+        dm: ['"DM Sans"', 'sans-serif'],   // optional custom name
+      },
+      letterSpacing: {
+        tightest: '-0.28px', // custom class for your design
+      },
+    },
   },
   plugins: [],
 }
